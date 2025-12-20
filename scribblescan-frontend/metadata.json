@@ -1,0 +1,5 @@
+{
+  "name": "ScribbleScan AI",
+  "description": "Professional handwriting recognition interface designed for high-accuracy Python/FastAPI model training and word-level recognition.",
+  "requestFramePermissions": ["camera"]
+}
